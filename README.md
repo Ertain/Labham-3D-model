@@ -1,4 +1,4 @@
-This is a labham 3D model made for the fans of Eimi Isami. This is based on the official designs that Eimi Isami has released. This was created with Blender.
+This is a labham 3D model made for the fans of Eimi Isami. This is based on the official designs that Eimi Isami has released. This was created with Blender. The model has accessories based on members of the Eimi Isami fan community. These can be found in the Blender file, under the "Accessories" group.
 
 ![Labham model in Blender](Screenshots/Labham_view.png)
 ![Labham model front view](Screenshots/Labham_front.png)
